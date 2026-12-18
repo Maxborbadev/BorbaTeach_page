@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0a12">
+<title>BorbaTech — Projetos e soluções digitais</title>
+<meta name="description" content="Conheça os projetos da BorbaTech, incluindo FinBot, WhatsApp Pro, SkinDraw, StreamHub e o Centro de Comando CS2 com PhoneBox.">
+<meta name="author" content="BorbaTech">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="BorbaTech">
+<meta property="og:title" content="BorbaTech — Projetos e soluções digitais">
+<meta property="og:description" content="Explore a coleção de projetos, automações e plataformas digitais da BorbaTech.">
+<meta property="og:image" content="assets/borbatech-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BorbaTech — Projetos e soluções digitais">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BorbaTech — Projetos e soluções digitais">
+<meta name="twitter:description" content="Explore os projetos digitais da BorbaTech.">
+<meta name="twitter:image" content="assets/borbatech-social.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/borbatech-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/borbatech-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="BorbaTech, início"><span class="brandmark"><img src="assets/borbatech-180.png" alt="" width="38" height="38"></span>Borba<span>Tech</span><i>.</i></a>
+    <nav id="navigation" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a></nav>
+    <a class="navcta" href="#projetos">Explorar projetos <span>↗</span></a>
+    <button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="hero-grid"></div>
+ <div class="wrap hero-inner">
+  <div class="hero-copy">
+   <div class="eyebrow"><span class="pulse"></span> ESTÚDIO DIGITAL <b>/</b> BORBA TECH</div>
+   <h1>Tecnologia que<br><em>ganha forma.</em></h1>
+   <p>Um laboratório de projetos digitais. Criamos soluções web, automações e ferramentas inteligentes para transformar ideias em produtos.</p>
+   <div class="actions"><a class="primary" href="#projetos">Ver projetos <span>↗</span></a><a class="secondary" href="#sobre">Conheça a BorbaTech <span>↓</span></a></div>
+  </div>
+  <div class="art" aria-hidden="true"><div class="art-glow"></div><canvas id="sculpture"></canvas><div class="art-label"><span>FIG. 01</span><span>FORMA DIGITAL / 3D</span></div></div>
+ </div>
+ <div class="wrap hero-bottom"><span><i></i> PORTFÓLIO DIGITAL</span><a href="#projetos">ROLE PARA EXPLORAR <b>↓</b></a></div>
+</section>
+<section class="projects wrap" id="projetos">
+ <div class="section-top"><div><div class="eyebrow"><span class="dash"></span> NOSSO ECOSSISTEMA</div><h2>Projetos<span>.</span></h2></div><p>Uma coleção de produtos e experimentos digitais da BorbaTech.</p></div>
+ <div class="filters" aria-label="Filtrar projetos"></div>
+ <div class="cards" id="cards"></div>
+ <p class="empty" hidden>Nenhum projeto nesta categoria.</p>
+</section>
+<section class="about" id="sobre"><div class="wrap about-inner"><div><div class="eyebrow"><span class="dash"></span> SOBRE NÓS</div><h2>Ideias em construção<span>.</span></h2></div><p>A BorbaTech reúne projetos de desenvolvimento web, automação e ferramentas digitais. Cada produto é uma oportunidade de experimentar, construir e evoluir.</p></div></section>
+</main>
+<footer class="site-footer">
+ <div class="wrap footer-main">
+  <div><a class="brand" href="#inicio">Borba<span>Tech</span><i>.</i></a><p>Tecnologia em primeiro lugar.</p></div>
+  <div class="footer-contacts"><div class="tag">Contatos</div>
+   <a href="https://www.instagram.com/maxborbadev/" target="_blank" rel="noopener noreferrer">Instagram pessoal <span>@maxborbadev ↗</span></a>
+   <a href="https://github.com/maxborbadev" target="_blank" rel="noopener noreferrer">GitHub <span>@maxborbadev ↗</span></a>
+   <a href="mailto:max.s_borba@outlook.com">E-mail <span>max.s_borba@outlook.com ↗</span></a>
+   <a href="https://www.instagram.com/borbatech.info/" target="_blank" rel="noopener noreferrer">Instagram BorbaTech <span>@borbatech.info ↗</span></a>
+  </div>
+ </div>
+ <div class="wrap footer-bottom"><span>© <span id="year"></span> BorbaTech</span><a href="#inicio">Voltar ao topo ↑</a></div>
+</footer>
+<dialog id="detail"><button class="close" aria-label="Fechar">×</button><div id="detail-content"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
+
