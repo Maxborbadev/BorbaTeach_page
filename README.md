@@ -1,6 +1,6 @@
 # BorbaTech
 
-Landing page responsiva com cinco projetos principais, filtros, detalhes e contatos.
+Landing page responsiva com seis projetos principais, filtros, detalhes e contatos.
 
 ## Abrir
 

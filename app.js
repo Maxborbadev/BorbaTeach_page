@@ -59,6 +59,32 @@ const projects = [
    "Integre o painel ao OBS Studio."
   ],
   tech:"Python · Flask · React · SQLite · OAuth 2.0 · WebSocket · Webhooks · APIs oficiais", private:true
+ },
+ {
+  name:"BorbaTech Guild", image:"assets/projects/borbatech-guild.webp", category:"Automação", color:"#1478df", icon:"stream",
+  status:"Validação final pendente",
+  description:"Automatize a gestão do seu servidor no Discord. Organize canais, distribua cargos e modere a comunidade pelo painel web ou com 21 comandos.",
+  intro:"O BorbaTech Guild é um bot de gestão e automação para comunidades no Discord. O painel web reúne estatísticas, atividades dos membros e eventos em tempo real.",
+  details:[
+   "O desenvolvimento está concluído. Faltam as validações finais de integração.",
+   "O projeto tem uma página de apresentação, instalação pelo Discord e autenticação via OAuth 2.0. A interface se adapta ao celular e ao computador. Você também pode usar 21 comandos diretamente no Discord."
+  ],
+  features:[
+   "Crie e gerencie canais, categorias, cargos e permissões automaticamente.",
+   "Acompanhe há quanto tempo cada membro está no servidor, as mensagens e a participação em canais de voz.",
+   "Distribua cargos conforme o nível, a experiência, a atividade e o tempo de participação de cada membro.",
+   "Receba novos membros com banners personalizados com foto de perfil, nome e mensagem de boas-vindas.",
+   "Configure filtros de conteúdo e aplique advertências, silenciamentos, expulsões e banimentos.",
+   "Defina níveis, pontos de XP e recompensas. Acompanhe os rankings semanais, mensais e gerais.",
+   "Atenda os membros em tickets privados com a equipe administrativa.",
+   "Organize sorteios e enquetes, receba sugestões e agende eventos.",
+   "Crie regras com condições e ações automáticas para a rotina do servidor.",
+   "Consulte os registros de atividades, alterações administrativas e ações de moderação.",
+   "Salve backups das configurações e da estrutura do servidor."
+  ],
+  signature:"BorbaTech Guild — Seu servidor, suas regras.",
+  tech:"Node.js · TypeScript · Discord.js · React · Vite · Tailwind CSS · Express · Prisma · SQLite",
+  integrations:"Discord API · OAuth 2.0 · WebSocket", private:true
  }
 ];
 const icons = {
@@ -107,6 +133,7 @@ cards.addEventListener("click",e=>{
    ${p.features ? `<ul>${p.features.map(text=>`<li>${text}</li>`).join("")}</ul>` : ""}
    ${p.signature ? `<p class="signature">${p.signature}</p>` : ""}
    <p><strong>Tecnologias</strong><br>${p.tech}</p>
+   ${p.integrations ? `<p><strong>Integrações</strong><br>${p.integrations}</p>` : ""}
    ${p.private ? "" : `<a class="primary" href="https://github.com/Maxborbadev/${p.repo}" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>`}
   </div>`;
  dialog.showModal();
