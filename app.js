@@ -1,9 +1,65 @@
 const projects = [
- {name:"FinBot",image:"assets/projects/finbot.jpg",category:"Automação",color:"#3d7fba",icon:"chart",description:"Agente financeiro para organizar gastos, receitas e relatórios pelo WhatsApp, com painel web.",tech:"Python · Node.js · Flask",repo:"finbot-borba-tech"},
- {name:"WhatsApp Pro",image:"assets/projects/whatsapp-pro.jpg",category:"Automação",color:"#328e86",icon:"stream",description:"Painel local para gerenciar conexões e automações de mensagens no WhatsApp.",tech:"Flask · Node.js · SQLite",private:true},
- {name:"SkinDraw",image:"assets/projects/skindraw.jpg",category:"Plataforma",color:"#a34dbb",icon:"cube",description:"Aplicação web para gestão e apresentação de rifas digitais, com área de participantes e administração.",tech:"Flask · React · SQLite",private:true},
- {name:"Centro de Comando CS2",image:"assets/projects/centro-comando-cs2.jpg",category:"Dashboard",color:"#704aab",icon:"orbit",description:"Painel de acompanhamento de partidas de CS2 em uma segunda tela, integrado ao aplicativo PhoneBox.",tech:"PhoneBox · Dashboard",repo:"Monitoramento_De_partidas_cs2_nax_cfg"},
- {name:"StreamHub",image:"assets/projects/streamhub.jpg",category:"Plataforma",color:"#7546d8",icon:"stream",description:"Central de transmissões com audiência e chats de diferentes plataformas em um único painel.",tech:"Python · React · APIs",private:true}
+ {
+  name:"FinBot", image:"assets/projects/finbot.webp", category:"Automação", color:"#3d7fba", icon:"chart",
+  description:"Registre despesas, receitas e compras no cartão de crédito pelo WhatsApp e acompanhe suas finanças no painel web.",
+  details:[
+   "Envie uma mensagem como “Gastei 50 no supermercado” ou “Recebi 2500 de salário”. O FinBot identifica o valor, categoriza a movimentação e faz o registro automaticamente.",
+   "No celular ou no computador, consulte o saldo, o histórico e os relatórios financeiros. O painel também permite gerenciar cartões de crédito e visualizar gráficos de gastos por categoria.",
+   "A equipe administra usuários, planos e assinaturas em um painel próprio. O sistema envia notificações automáticas e aceita pagamentos via Pix pelo Mercado Pago."
+  ],
+  signature:"FinBot — Suas finanças organizadas a uma mensagem de distância.",
+  tech:"Python · Flask · Node.js · JavaScript · SQLite", repo:"finbot-borba-tech"
+ },
+ {
+  name:"BorbaTech Disparador Whats Pro", image:"assets/projects/whatsapp-pro.webp", category:"Automação", color:"#328e86", icon:"stream",
+  description:"Organize contatos por bairro, crie campanhas segmentadas no WhatsApp e acompanhe o histórico de envios.",
+  details:[
+   "Empresas, comércios, prestadores de serviços e equipes de atendimento podem gerenciar a comunicação com clientes pelo celular ou computador."
+  ],
+  features:[
+   "Conecte o WhatsApp por QR Code ou código de pareamento e proteja as contas com senha.",
+   "Cadastre contatos com identificação do bairro pelo CEP e selecione vários bairros na mesma campanha.",
+   "Envie textos formatados, emojis, fotos, áudios e arquivos para contatos e grupos.",
+   "Identifique os aniversariantes e envie mensagens de parabéns.",
+   "Consulte os indicadores e o histórico de envios no painel."
+  ],
+  signature:"BorbaTech — Criado por Maxborbadev",
+  tech:"Flask · Node.js · SQLite", private:true
+ },
+ {
+  name:"SkinDraw", image:"assets/projects/skindraw.webp", category:"Plataforma", color:"#a34dbb", icon:"cube",
+  description:"Participe de rifas digitais de skins, escolha seus números e acompanhe os sorteios em uma roleta animada.",
+  details:[
+   "O SkinDraw reúne rifas gratuitas, rifas com requisitos de participação e rifas pagas via Pix pelo Mercado Pago.",
+   "No celular ou no computador, os jogadores têm acesso à área do usuário, ao ranking de participantes e às notificações. A plataforma também conta com um painel administrativo."
+  ],
+  tech:"Flask · React · SQLite", private:true
+ },
+ {
+  name:"Centro de Comando CS2", image:"assets/projects/centro-comando-cs2.webp", category:"Dashboard", color:"#704aab", icon:"orbit",
+  description:"Use seu celular Android como segunda tela para acompanhar o mapa, o placar, o round e o estado da C4 em partidas de Counter-Strike 2.",
+  details:[
+   "O BorbaTech Centro de Comando CS2 recebe atualizações pelo Game State Integration (GSI) e exibe as estatísticas disponíveis do jogador e da equipe sem precisar sair da tela do jogo.",
+   "O painel requer o aplicativo PhoneBox no Android e uma conexão local com o computador. Os dados exibidos dependem das informações que o CS2 disponibiliza pelo GSI."
+  ],
+  tech:"Game State Integration (GSI) · PhoneBox", repo:"Monitoramento_De_partidas_cs2_nax_cfg"
+ },
+ {
+  name:"StreamHub", image:"assets/projects/streamhub.webp", category:"Plataforma", color:"#7546d8", icon:"stream",
+  status:"Em desenvolvimento",
+  description:"Central de gerenciamento de lives que integra YouTube, Twitch e Kick em um único painel, com multichat, monitoramento de audiência em tempo real, estatísticas e integração com OBS Studio.",
+  intro:"O StreamHub é a central de transmissões ao vivo da BorbaTech. Streamers e criadores de conteúdo podem gerenciar lives do YouTube, da Twitch e da Kick em um único painel.",
+  details:[
+   "O aplicativo para Windows tem inicialização simplificada, armazena os dados localmente e permite entrar com as contas oficiais de cada plataforma."
+  ],
+  features:[
+   "Converse com as três comunidades em um chat unificado.",
+   "Acompanhe o número de espectadores em tempo real e compare o desempenho das lives com gráficos e histórico de audiência.",
+   "Gerencie títulos e informações das transmissões. Se quiser, ative a inteligência artificial local para receber sugestões de títulos.",
+   "Integre o painel ao OBS Studio."
+  ],
+  tech:"Python · Flask · React · SQLite · OAuth 2.0 · WebSocket · Webhooks · APIs oficiais", private:true
+ }
 ];
 const icons = {
  cube:'<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="m120 20 48 26v49l-48 26-48-26V46z M72 46l48 27 48-27 M120 73v48"/><path opacity=".5" d="m120 32 36 20-36 20-36-20z M84 57v32l26 15 M156 57v32l-26 15"/></g>',
@@ -15,18 +71,46 @@ const filters=["Todos","Plataforma","Automação","Dashboard"];
 let active="Todos";
 const cards=document.querySelector("#cards");
 const dialog=document.querySelector("#detail");
+function projectTag(p){
+ return `<div class="tag">${p.category}${p.status ? " · "+p.status : ""}</div>`;
+}
+function projectVisual(p){
+ return `<div class="visual" style="--glow:${p.color}88;${p.image ? "--banner:url("+p.image+")" : ""}">
+  <svg viewBox="0 0 240 140" aria-hidden="true"><g style="color:#d8c7ff">${icons[p.icon]}</g></svg>
+  ${p.image ? `<img class="project-image" src="${p.image}" alt="" loading="lazy" onload="this.classList.add('loaded')" onerror="this.remove()">` : ""}
+ </div>`;
+}
 function render(){
  document.querySelector(".filters").innerHTML=filters.map(f=>'<button class="filter '+(active===f?'active':'')+'" aria-pressed="'+(active===f)+'" data-filter="'+f+'">'+f+'</button>').join("");
  const list=projects.filter(p=>active==="Todos"||p.category===active);
- cards.innerHTML=list.map(p=>'<article class="card"><div class="visual" style="--glow:'+p.color+'88;color:'+p.color+'"><svg viewBox="0 0 240 140" aria-hidden="true"><g style="color:#d8c7ff">'+icons[p.icon]+'</g></svg><img class="project-image" src="'+p.image+'" alt="" loading="lazy" onload="this.classList.add(&quot;loaded&quot;)" onerror="this.remove()"></div><div class="card-body"><div class="tag">'+p.category+'</div><h3>'+p.name+'</h3><p>'+p.description+'</p><button class="detail-btn" data-index="'+projects.indexOf(p)+'">Ver detalhes <span>↗</span></button></div></article>').join("");
+ cards.innerHTML=list.map(p=>`<article class="card">
+  ${projectVisual(p)}
+  <div class="card-body">
+   ${projectTag(p)}<h3>${p.name}</h3><p>${p.description}</p>
+   <button class="detail-btn" data-index="${projects.indexOf(p)}" aria-label="Ver detalhes de ${p.name}">Ver detalhes <span>↗</span></button>
+  </div>
+ </article>`).join("");
  document.querySelector(".empty").hidden=list.length>0;
 }
 document.querySelector(".filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;active=b.dataset.filter;render();document.querySelector('[data-filter="'+active+'"]').focus()});
 cards.addEventListener("click",e=>{
  const b=e.target.closest("[data-index]");if(!b)return;
  const p=projects[Number(b.dataset.index)];
- document.querySelector("#detail-content").innerHTML='<div class="tag">'+p.category+'</div><h2>'+p.name+'<span style="color:#ad86ff">.</span></h2><p>'+p.description+'</p><p><strong>Tecnologias</strong><br>'+p.tech+'</p>'+(p.private?'':'<a class="primary" href="https://github.com/Maxborbadev/'+p.repo+'" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>');
+ const content=document.querySelector("#detail-content");
+ content.innerHTML=`
+  ${p.image ? projectVisual(p) : ""}
+  <div class="detail-copy">
+   ${projectTag(p)}
+   <h2 id="detail-title">${p.name}<span style="color:#ad86ff">.</span></h2>
+   <p>${p.intro || p.description}</p>
+   ${(p.details || []).map(text=>`<p>${text}</p>`).join("")}
+   ${p.features ? `<ul>${p.features.map(text=>`<li>${text}</li>`).join("")}</ul>` : ""}
+   ${p.signature ? `<p class="signature">${p.signature}</p>` : ""}
+   <p><strong>Tecnologias</strong><br>${p.tech}</p>
+   ${p.private ? "" : `<a class="primary" href="https://github.com/Maxborbadev/${p.repo}" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>`}
+  </div>`;
  dialog.showModal();
+ content.scrollTop=0;
 });
 document.querySelector(".close").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
@@ -35,57 +119,3 @@ menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.
 nav.addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Abrir menu")}});
 document.querySelector("#year").textContent=new Date().getFullYear();
 render();
-
-// A shaded, projected parametric knot.
-const canvas=document.querySelector("#sculpture"),ctx=canvas.getContext("2d");
-let angle=0;
-const tau=Math.PI*2;
-function draw(){
- const box=canvas.getBoundingClientRect(),w=box.width,h=box.height,dpr=Math.min(devicePixelRatio||1,2);
- if(!w||!h)return;
- canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);
- const scale=Math.min(w/7.7,h/6.1);
- function center(t){return [(2+0.72*Math.cos(3*t))*Math.cos(2*t),(2+0.72*Math.cos(3*t))*Math.sin(2*t),0.72*Math.sin(3*t)]}
- const sub=(a,b)=>a.map((v,i)=>v-b[i]);
- const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
- const norm=a=>{let l=Math.hypot(...a);return a.map(v=>v/l)};
- function rotate(p){
-  let [x,y,z]=p;let a=.35+angle;[x,z]=[x*Math.cos(a)+z*Math.sin(a),-x*Math.sin(a)+z*Math.cos(a)];
-  a=.55;[y,z]=[y*Math.cos(a)-z*Math.sin(a),y*Math.sin(a)+z*Math.cos(a)];
-  a=-.34;return [x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a),z];
- }
- function surface(t,v){
-  const c=center(t),tan=norm(sub(center(t+.001),center(t-.001))),n=norm(cross(tan,[0,0,1])),b=norm(cross(tan,n));
-  const rad=.43;
-  return rotate(c.map((x,i)=>x+rad*(n[i]*Math.cos(v)+b[i]*Math.sin(v))));
- }
- const project=p=>[w*.5+p[0]*scale*(1+p[2]*.035),h*.49-p[1]*scale*(1+p[2]*.035)];
- const rows=190,cols=32,mesh=[];
- for(let i=0;i<rows;i++)for(let j=0;j<cols;j++){
-  const t=i*tau/rows,v=j*tau/cols,dt=tau/rows,dv=tau/cols;
-  const pts=[surface(t,v),surface(t+dt,v),surface(t+dt,v+dv),surface(t,v+dv)];
-  const normal=norm(cross(sub(pts[1],pts[0]),sub(pts[3],pts[0])));
-  const light=Math.abs(normal[0]*-.38+normal[1]*.52+normal[2]*.76);
-  const shine=Math.pow(light,12),rim=Math.pow(1-Math.abs(normal[2]),2);
-  const value=Math.min(1,.13+.48*light+.5*shine+.13*rim);
-  mesh.push({pts:pts.map(project),z:pts.reduce((s,p)=>s+p[2],0)/4,value,shine,j});
- }
- mesh.sort((a,b)=>a.z-b.z);
- for(const f of mesh){
-  const k=f.value,s=f.shine;
-  const r=Math.round(38+170*k+39*s),g=Math.round(17+133*k+68*s),b=Math.round(82+170*k);
-  ctx.beginPath();f.pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();
-  ctx.fillStyle='rgb('+r+','+g+','+b+')';ctx.fill();ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=.55;ctx.stroke();
-  if(f.j%4===0){ctx.beginPath();ctx.moveTo(...f.pts[0]);ctx.lineTo(...f.pts[1]);ctx.strokeStyle='rgba(222,194,255,.19)';ctx.lineWidth=.55;ctx.stroke()}
- }
-}
-new ResizeObserver(draw).observe(canvas);
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
- let frame=0,target=0;
- canvas.parentElement.addEventListener("pointermove",e=>{const r=canvas.getBoundingClientRect();target=((e.clientX-r.left)/r.width-.5)*.32;animate()});
- canvas.parentElement.addEventListener("pointerleave",()=>{target=0;animate()});
- function animate(){if(frame)return;frame=requestAnimationFrame(function step(){angle+=(target-angle)*.18;draw();if(Math.abs(target-angle)>.002)frame=requestAnimationFrame(step);else frame=0})}
-}
-
-
-

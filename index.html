@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0b0a12">
 <title>BorbaTech — Projetos e soluções digitais</title>
-<meta name="description" content="Conheça os projetos da BorbaTech, incluindo FinBot, WhatsApp Pro, SkinDraw, StreamHub e o Centro de Comando CS2 com PhoneBox.">
+<meta name="description" content="Conheça os projetos da BorbaTech, incluindo FinBot, BorbaTech Disparador Whats Pro, SkinDraw, StreamHub e o Centro de Comando CS2 com PhoneBox.">
 <meta name="author" content="BorbaTech">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -47,7 +47,18 @@
    <p>Um laboratório de projetos digitais. Criamos soluções web, automações e ferramentas inteligentes para transformar ideias em produtos.</p>
    <div class="actions"><a class="primary" href="#projetos">Ver projetos <span>↗</span></a><a class="secondary" href="#sobre">Conheça a BorbaTech <span>↓</span></a></div>
   </div>
-  <div class="art" aria-hidden="true"><div class="art-glow"></div><canvas id="sculpture"></canvas><div class="art-label"><span>FIG. 01</span><span>FORMA DIGITAL / 3D</span></div></div>
+  <svg class="hero-logo" viewBox="0 0 1254 1254" role="img" aria-label="BorbaTech — Soluções inteligentes para o seu computador!">
+   <defs>
+    <!-- O contorno acompanha o emblema e a faixa, ocultando o fundo quadriculado do arquivo. -->
+    <clipPath id="logo-outline">
+     <path d="M69 600 C80 305 333 57 630 56 C926 57 1164 305 1160 600
+              Q1159 657 1145 713 L1173 714 1187 724 1239 778 1183 882 1144 904
+              C1018 1088 829 1208 605 1207 C391 1203 219 1081 103 904
+              L63 881 14 781 85 725 Q68 661 69 600Z"/>
+    </clipPath>
+   </defs>
+   <image href="logoborbatech.jfif" width="1254" height="1254" clip-path="url(#logo-outline)"/>
+  </svg>
  </div>
  <div class="wrap hero-bottom"><span><i></i> PORTFÓLIO DIGITAL</span><a href="#projetos">ROLE PARA EXPLORAR <b>↓</b></a></div>
 </section>
@@ -57,7 +68,22 @@
  <div class="cards" id="cards"></div>
  <p class="empty" hidden>Nenhum projeto nesta categoria.</p>
 </section>
-<section class="about" id="sobre"><div class="wrap about-inner"><div><div class="eyebrow"><span class="dash"></span> SOBRE NÓS</div><h2>Ideias em construção<span>.</span></h2></div><p>A BorbaTech reúne projetos de desenvolvimento web, automação e ferramentas digitais. Cada produto é uma oportunidade de experimentar, construir e evoluir.</p></div></section>
+<section class="about" id="sobre" aria-labelledby="about-title">
+ <div class="wrap about-inner">
+  <img class="about-portrait" src="assets/max-borba.webp" alt="Retrato de Max Borba" width="1122" height="1402" loading="lazy">
+  <div class="about-heading">
+   <div class="eyebrow"><span class="dash"></span> POR TRÁS DA BORBATECH</div>
+   <h2 id="about-title">Eu&nbsp;sou&nbsp;o Max&nbsp;Borba<span>.</span></h2>
+  </div>
+  <div class="about-story">
+   <p>Comecei a programar por curiosidade. Quando me pegava repetindo a mesma tarefa pela terceira vez, já queria descobrir como fazer o computador cuidar dela por mim.</p>
+   <p>Por um tempo, meus projetos ficaram espalhados em pastas no computador. Quando decidi compartilhar o que estava criando, quis reunir tudo sob um nome que tivesse a minha cara. Juntei meu sobrenome à minha paixão por tecnologia e assim nasceu a BorbaTech.</p>
+   <p>Hoje, crio ferramentas que eu mesmo gostaria de usar, como o FinBot para registrar gastos pelo WhatsApp e o StreamHub para acompanhar vários chats em uma só tela.</p>
+   <p>Também sou apaixonado por jogos, especialmente por <strong>Counter-Strike</strong>. Sou bom de AWP, mas, se eu errar um tiro fácil, prefiro conferir o ping antes de comentar.</p>
+   <p>Essa paixão me dá ideias e me motiva a criar novos projetos. Foi jogando CS que pensei em usar o celular como segunda tela para acompanhar o mapa, o placar e o estado da C4. Daí surgiu o Centro de Comando CS2.</p>
+  </div>
+ </div>
+</section>
 </main>
 <footer class="site-footer">
  <div class="wrap footer-main">
@@ -71,7 +97,7 @@
  </div>
  <div class="wrap footer-bottom"><span>© <span id="year"></span> BorbaTech</span><a href="#inicio">Voltar ao topo ↑</a></div>
 </footer>
-<dialog id="detail"><button class="close" aria-label="Fechar">×</button><div id="detail-content"></div></dialog>
+<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="Fechar">×</button><div id="detail-content"></div></dialog>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,13 +1,11 @@
 # Fotos dos projetos
 
-Adicione imagens JPG com estes nomes para aparecerem automaticamente nos cartões.
+Os cartões e a janela de detalhes usam o campo `image` de cada projeto em `app.js`.
 
-- finbot.jpg
-- whatsapp-pro.jpg
-- skindraw.jpg
-- centro-comando-cs2.jpg
-- streamhub.jpg
+- finbot.webp
+- whatsapp-pro.webp
+- skindraw.webp
+- centro-comando-cs2.webp
+- streamhub.webp
 
-Prefira imagens horizontais, por exemplo 1200 × 630 px. Enquanto uma foto estiver ausente, o cartão mostra o ícone padrão.
-
-Para usar outro nome ou formato, altere o campo `image` do projeto em `app.js`.
+Prefira imagens horizontais em 16:9. Outras proporções são exibidas sem cortes. Quando não há imagem, o cartão mostra o ícone padrão.
